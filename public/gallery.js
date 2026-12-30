@@ -257,8 +257,8 @@ function renderGallery() {
       <h3>${t('下一位参赛模型', 'Next Model Exhibit')}</h3>
       <p>${t('用其他模型生成「鹈鹕骑自行车」的 SVG 后，按下面两步就能加入画廊：', 'Add a new model’s pelican SVG in two quick steps:')}</p>
       <ol>
-        <li>${t('把文件保存到', 'Save the SVG to')} <code>pelican/svgs/模型名.svg</code></li>
-        <li>${t('在', 'Add an entry in')} <code>pelican/models.js</code> ${t('新增一条记录', '')}</li>
+        <li>${t('把文件保存到', 'Save the SVG to')} <code>public/svgs/模型名.svg</code></li>
+        <li>${t('在', 'Add an entry in')} <code>public/models.js</code> ${t('新增一条记录', '')}</li>
       </ol>
     `
     grid.appendChild(ph)

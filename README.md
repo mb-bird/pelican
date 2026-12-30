@@ -8,3 +8,5 @@
 - 从仓库根目录运行 python -m http.server 8080 --directory public 预览。
 - Pages 使用 GitHub Actions；PR/main 执行验证，审核提交通过手动发布。
 - 来源：mb-bird/zasmia c923cf37115035f484111bc9465966f2bc26e434:pelican/。默认站点 https://mb-bird.github.io/pelican/，门户使用 /。
+
+预览站点 v1.0.1：增加 noindex，更新贡献提示以匹配独立仓库目录。
