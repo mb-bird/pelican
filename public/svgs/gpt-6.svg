@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-labelledby="title desc">
+  <title id="title">Saltwind — a pelican on a bicycle</title>
+  <desc id="desc">A white pelican with a large golden bill pedals a vermilion bicycle along a breezy coastal road. Its feet follow the pedals, the wheels turn, a scarf flutters and the shoreline scrolls past.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#f6dfb1"/><stop offset="1" stop-color="#fbf2d8"/>
+    </linearGradient>
+    <linearGradient id="sea" x2="0" y2="1">
+      <stop stop-color="#81b9af"/><stop offset="1" stop-color="#377e82"/>
+    </linearGradient>
+    <linearGradient id="plumage" x2=".25" y2="1">
+      <stop stop-color="#fffdf0"/><stop offset=".68" stop-color="#f5ebd4"/><stop offset="1" stop-color="#cfc6af"/>
+    </linearGradient>
+    <linearGradient id="bill" x2="0" y2="1">
+      <stop stop-color="#f9ce70"/><stop offset="1" stop-color="#e98c4b"/>
+    </linearGradient>
+    <linearGradient id="pouch" x2=".2" y2="1">
+      <stop stop-color="#f8ce85"/><stop offset="1" stop-color="#d98c61"/>
+    </linearGradient>
+    <pattern id="paper" width="17" height="19" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="3" r=".65" fill="#77584c" opacity=".13"/>
+      <circle cx="11" cy="13" r=".5" fill="#fffdf1" opacity=".65"/>
+    </pattern>
+    <g id="wheel">
+      <circle r="103" fill="#f4e7cb" stroke="#263b3c" stroke-width="11"/>
+      <circle r="94" fill="none" stroke="#c5aa7d" stroke-width="3"/>
+      <g stroke="#6b7974" stroke-width="1.5">
+        <path d="M-91 0H91 M0 -91V91 M-64 -64L64 64 M-64 64L64 -64 M-84 -35L84 35 M-35 -84L35 84 M-84 35L84 -35 M-35 84L35 -84"/>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="1.1s" repeatCount="indefinite"/>
+      </g>
+      <circle r="10" fill="#f4d59c" stroke="#263b3c" stroke-width="4"/>
+      <circle r="3.5" fill="#263b3c"/>
+    </g>
+    <g id="cloud" fill="#fff9e8" opacity=".8">
+      <path d="M0 30Q15 13 37 19Q51 -7 77 1Q95 3 103 18Q132 13 147 30Z"/>
+    </g>
+    <g id="grass" fill="none" stroke="#597d66" stroke-width="2.6" stroke-linecap="round">
+      <path d="M0 0Q-5 -25 -19 -38 M0 0Q8 -26 22 -45 M0 0Q0 -35 5 -54 M0 0Q-17 -17 -28 -19 M0 0Q14 -15 31 -19"/>
+    </g>
+    <clipPath id="scene"><rect width="960" height="560" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#scene)">
+    <rect width="960" height="560" fill="url(#sky)"/>
+    <circle cx="770" cy="106" r="65" fill="#e8a353" opacity=".88"/>
+    <circle cx="770" cy="106" r="77" fill="none" stroke="#e8a353" stroke-width="1.6" opacity=".48"/>
+    <g>
+      <use href="#cloud" x="22" y="62"/>
+      <use href="#cloud" x="365" y="27" transform="translate(365 27) scale(.75) translate(-365 -27)"/>
+      <use href="#cloud" x="865" y="62"/>
+      <use href="#cloud" x="982" y="62"/>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-960 0" dur="78s" repeatCount="indefinite"/>
+    </g>
+    <path d="M0 222L67 189 146 206 251 168 317 190 414 222 547 205 656 226 960 220V341H0Z" fill="#a8baa0"/>
+    <path d="M0 241Q105 192 204 237T425 238T650 246T960 234V344H0Z" fill="#759f91"/>
+    <path d="M0 259H960V387H0Z" fill="url(#sea)"/>
+    <g fill="none" stroke="#e9e5c1" stroke-linecap="round" opacity=".62">
+      <path d="M13 284h65m23 0h24m94 22h108m47 -29h45m72 51h86m38 -34h107m43 29h55m29 -36h62 M973 284h65m23 0h24m94 22h108m47 -29h45m72 51h86m38 -34h107m43 29h55m29 -36h62" stroke-width="3"/>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-960 0" dur="32s" repeatCount="indefinite"/>
+    </g>
+    <path d="M0 352Q140 327 256 349T508 352T747 343T960 350V424H0Z" fill="#e6c88e"/>
+    <path d="M0 385Q166 372 325 383T644 380T960 382V560H0Z" fill="#c9b293"/>
+    <path d="M0 406H960M0 519H960" stroke="#a28d73" stroke-width="3"/>
+    <g fill="#f5e3bd" opacity=".8">
+      <path d="M0 520h92v7H0z M170 520h92v7h-92z M340 520h92v7h-92z M510 520h92v7h-92z M680 520h92v7h-92z M850 520h92v7h-92z M1020 520h92v7h-92z"/>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-170 0" dur=".68s" repeatCount="indefinite"/>
+    </g>
+    <g opacity=".85">
+      <use href="#grass" x="40" y="385"/><use href="#grass" x="150" y="379" transform="translate(150 379) scale(.65) translate(-150 -379)"/>
+      <use href="#grass" x="785" y="383"/><use href="#grass" x="914" y="382"/><use href="#grass" x="1000" y="385"/>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-960 0" dur="12s" repeatCount="indefinite"/>
+    </g>
+    <ellipse cx="461" cy="494" rx="335" ry="13" fill="#70675e" opacity=".23"/>
+    <!-- Wheels and rear-side leg -->
+    <use href="#wheel" x="245" y="387"/>
+    <use href="#wheel" x="690" y="387"/>
+    <g stroke-linecap="round" stroke-linejoin="round">
+      <path fill="none" stroke="#9f6e50" stroke-width="16" d="M398 250L463.66 302.39L410.00 382.00">
+        <animate attributeName="d" values="M398 250L463.66 302.39L410.00 382.00;M398 250L466.73 298.29L410.58 376.15;M398 250L469.78 293.64L412.28 370.52;M398 250L472.64 288.52L415.06 365.33;M398 250L475.20 283.11L418.79 360.79;M398 250L477.31 277.67L423.33 357.06;M398 250L478.91 272.57L428.52 354.28;M398 250L480.00 268.23L434.15 352.58;M398 250L480.64 265.03L440.00 352.00;M398 250L480.95 263.22L445.85 352.58;M398 250L481.00 262.93L451.48 354.28;M398 250L480.80 264.14L456.67 357.06;M398 250L480.32 266.71L461.21 360.79;M398 250L479.48 270.44L464.94 365.33;M398 250L478.17 275.09L467.72 370.52;M398 250L476.31 280.39L469.42 376.15;M398 250L473.86 286.08L470.00 382.00;M398 250L470.83 291.86L469.42 387.85;M398 250L467.29 297.48L467.72 393.48;M398 250L463.43 302.68L464.94 398.67;M398 250L459.49 307.23L461.21 403.21;M398 250L455.80 310.95L456.67 406.94;M398 250L452.73 313.72L451.48 409.72;M398 250L450.54 315.54L445.85 411.42;M398 250L449.37 316.46L440.00 412.00;M398 250L449.18 316.61L434.15 411.42;M398 250L449.82 316.11L428.52 409.72;M398 250L451.14 315.06L423.33 406.94;M398 250L452.98 313.51L418.79 403.21;M398 250L455.24 311.48L415.06 398.67;M398 250L457.82 308.97L412.28 393.48;M398 250L460.66 305.95L410.58 387.85;M398 250L463.66 302.39L410.00 382.00" dur="1.8s" repeatCount="indefinite"/>
+      </path>
+      <g transform="translate(410.00 382.00)">
+        <path d="M-10 -4Q7 -7 14 0L27 5 21 10 7 8 -11 7Z" fill="#ae7951" stroke="#6b5247" stroke-width="2"/>
+        <animateTransform attributeName="transform" type="translate" values="410.00 382.00;410.58 376.15;412.28 370.52;415.06 365.33;418.79 360.79;423.33 357.06;428.52 354.28;434.15 352.58;440.00 352.00;445.85 352.58;451.48 354.28;456.67 357.06;461.21 360.79;464.94 365.33;467.72 370.52;469.42 376.15;470.00 382.00;469.42 387.85;467.72 393.48;464.94 398.67;461.21 403.21;456.67 406.94;451.48 409.72;445.85 411.42;440.00 412.00;434.15 411.42;428.52 409.72;423.33 406.94;418.79 403.21;415.06 398.67;412.28 393.48;410.58 387.85;410.00 382.00" dur="1.8s" repeatCount="indefinite"/>
+      </g>
+    </g>
+    <!-- Steel frame, fork and chain drive -->
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M245 387L384 250 440 387 245 387M384 250Q478 251 608 274L440 387M608 274L630 327 690 387" stroke="#343d3b" stroke-width="18"/>
+      <path d="M245 387L384 250 440 387 245 387M384 250Q478 251 608 274L440 387M608 274L630 327 690 387" stroke="#b94d38" stroke-width="12"/>
+      <path d="M277 357L374 261M402 251Q493 253 595 272M451 377L597 282" stroke="#e3815e" stroke-width="2.5"/>
+      <path d="M384 250L373 217M608 274L593 229 639 207Q658 205 665 219L660 229" stroke="#344744" stroke-width="8"/>
+      <path d="M649 227L668 222" stroke="#513d35" stroke-width="11"/>
+      <path d="M342 213Q367 208 403 213L397 225 354 226Z" fill="#5d4637" stroke="#293b39" stroke-width="3"/>
+      <path d="M148 350A103 103 0 0 1 330 323M596 345A103 103 0 0 1 784 343" stroke="#344744" stroke-width="11"/>
+      <path d="M148 350A103 103 0 0 1 330 323M596 345A103 103 0 0 1 784 343" stroke="#dba85c" stroke-width="6"/>
+      <path d="M245 376L440 358A29 29 0 0 1 440 416L245 398A11 11 0 0 1 245 376Z" fill="none" stroke="#594b40" stroke-width="4" stroke-dasharray="3 3">
+        <animate attributeName="stroke-dashoffset" from="0" to="-60" dur="1.8s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <g transform="translate(440 387)">
+      <g>
+        <circle r="29" fill="#c3ad83" stroke="#344744" stroke-width="4" stroke-dasharray="4 2"/>
+        <circle r="20" fill="#b94d38" stroke="#344744" stroke-width="3"/>
+        <path d="M-16 0H16M0 -16V16" stroke="#f6e5bc" stroke-width="5"/>
+        <path d="M-30 0H30" stroke="#344744" stroke-width="7" stroke-linecap="round"/>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="1.8s" repeatCount="indefinite"/>
+      </g>
+      <circle r="5" fill="#344744"/>
+    </g>
+    <!-- Near-side leg and webbed foot -->
+    <path d="M411 254L482.60 291.88L470.00 382.00" fill="none" stroke="#644c40" stroke-width="20" stroke-linecap="round" stroke-linejoin="round">
+      <animate attributeName="d" values="M411 254L482.60 291.88L470.00 382.00;M411 254L479.39 297.40L469.42 387.85;M411 254L475.63 302.83L467.72 393.48;M411 254L471.46 307.90L464.94 398.67;M411 254L467.12 312.41L461.21 403.21;M411 254L462.93 316.16L456.67 406.94;M411 254L459.26 319.05L451.48 409.72;M411 254L456.46 321.04L445.85 411.42;M411 254L454.71 322.20L440.00 412.00;M411 254L454.03 322.62L434.15 411.42;M411 254L454.31 322.45L428.52 409.72;M411 254L455.37 321.77L423.33 406.94;M411 254L457.04 320.64L418.79 403.21;M411 254L459.21 319.09L415.06 398.67;M411 254L461.77 317.11L412.28 393.48;M411 254L464.66 314.67L410.58 387.85;M411 254L467.82 311.73L410.00 382.00;M411 254L471.16 308.24L410.58 376.15;M411 254L474.58 304.19L412.28 370.52;M411 254L477.96 299.58L415.06 365.33;M411 254L481.14 294.51L418.79 360.79;M411 254L483.96 289.19L423.33 357.06;M411 254L486.26 283.95L428.52 354.28;M411 254L487.98 279.21L434.15 352.58;M411 254L489.12 275.40L440.00 352.00;M411 254L489.77 272.88L445.85 352.58;M411 254L490.01 271.84L451.48 354.28;M411 254L489.90 272.34L456.67 357.06;M411 254L489.42 274.27L461.21 360.79;M411 254L488.53 277.44L464.94 365.33;M411 254L487.15 281.62L467.72 370.52;M411 254L485.18 286.52L469.42 376.15;M411 254L482.60 291.88L470.00 382.00" dur="1.8s" repeatCount="indefinite"/>
+    </path>
+    <path d="M411 254L482.60 291.88L470.00 382.00" fill="none" stroke="#e6ac63" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+      <animate attributeName="d" values="M411 254L482.60 291.88L470.00 382.00;M411 254L479.39 297.40L469.42 387.85;M411 254L475.63 302.83L467.72 393.48;M411 254L471.46 307.90L464.94 398.67;M411 254L467.12 312.41L461.21 403.21;M411 254L462.93 316.16L456.67 406.94;M411 254L459.26 319.05L451.48 409.72;M411 254L456.46 321.04L445.85 411.42;M411 254L454.71 322.20L440.00 412.00;M411 254L454.03 322.62L434.15 411.42;M411 254L454.31 322.45L428.52 409.72;M411 254L455.37 321.77L423.33 406.94;M411 254L457.04 320.64L418.79 403.21;M411 254L459.21 319.09L415.06 398.67;M411 254L461.77 317.11L412.28 393.48;M411 254L464.66 314.67L410.58 387.85;M411 254L467.82 311.73L410.00 382.00;M411 254L471.16 308.24L410.58 376.15;M411 254L474.58 304.19L412.28 370.52;M411 254L477.96 299.58L415.06 365.33;M411 254L481.14 294.51L418.79 360.79;M411 254L483.96 289.19L423.33 357.06;M411 254L486.26 283.95L428.52 354.28;M411 254L487.98 279.21L434.15 352.58;M411 254L489.12 275.40L440.00 352.00;M411 254L489.77 272.88L445.85 352.58;M411 254L490.01 271.84L451.48 354.28;M411 254L489.90 272.34L456.67 357.06;M411 254L489.42 274.27L461.21 360.79;M411 254L488.53 277.44L464.94 365.33;M411 254L487.15 281.62L467.72 370.52;M411 254L485.18 286.52L469.42 376.15;M411 254L482.60 291.88L470.00 382.00" dur="1.8s" repeatCount="indefinite"/>
+    </path>
+    <g transform="translate(470.00 382.00)">
+      <path d="M-11 9H24" stroke="#344744" stroke-width="7" stroke-linecap="round"/>
+      <path d="M-9 -10Q4 -11 12 -3L31 3 24 10 13 7 6 10 -11 5Z" fill="#e8ad60" stroke="#644c40" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M8 0l12 5M3 2l10 6" stroke="#b87343" stroke-width="1.5" fill="none"/>
+      <animateTransform attributeName="transform" type="translate" values="470.00 382.00;469.42 387.85;467.72 393.48;464.94 398.67;461.21 403.21;456.67 406.94;451.48 409.72;445.85 411.42;440.00 412.00;434.15 411.42;428.52 409.72;423.33 406.94;418.79 403.21;415.06 398.67;412.28 393.48;410.58 387.85;410.00 382.00;410.58 376.15;412.28 370.52;415.06 365.33;418.79 360.79;423.33 357.06;428.52 354.28;434.15 352.58;440.00 352.00;445.85 352.58;451.48 354.28;456.67 357.06;461.21 360.79;464.94 365.33;467.72 370.52;469.42 376.15;470.00 382.00" dur="1.8s" repeatCount="indefinite"/>
+    </g>
+    <!-- Pelican silhouette: tapered tail, rounded breast, S-curved neck and crown -->
+    <g stroke="#414b46" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M338 204Q305 196 285 175L274 187 300 221 267 212Q286 240 324 248L370 241Z" fill="#596662"/>
+      <path d="M327 200Q345 171 394 167Q420 165 436 180Q459 154 447 130Q429 108 447 83Q462 59 497 66Q529 72 537 100Q544 125 520 145Q497 157 498 183Q502 237 460 263Q414 290 361 263Q312 244 327 200Z" fill="url(#plumage)"/>
+      <path d="M446 87Q442 67 456 52Q457 69 463 71Q467 50 482 46Q477 61 481 68Q493 53 505 56L499 71" fill="#fff8e7"/>
+      <path d="M473 147Q482 178 469 207Q453 238 420 246" fill="none" stroke="#c0b49e" stroke-width="3"/>
+      <path d="M506 105Q550 104 579 113L691 130Q706 134 695 145Q660 160 620 168Q564 185 532 158Q518 143 506 132Z" fill="url(#pouch)">
+        <animate attributeName="d" dur="1.8s" repeatCount="indefinite" values="M506 105Q550 104 579 113L691 130Q706 134 695 145Q660 160 620 168Q564 185 532 158Q518 143 506 132Z;M506 105Q550 104 579 113L691 130Q706 134 695 145Q660 166 620 173Q564 192 532 160Q518 143 506 132Z;M506 105Q550 104 579 113L691 130Q706 134 695 145Q660 160 620 168Q564 185 532 158Q518 143 506 132Z"/>
+      </path>
+      <path d="M505 103Q532 94 561 101L692 126Q712 130 706 138L696 142Q633 134 571 130L511 124Z" fill="url(#bill)"/>
+      <path d="M547 112L688 133" stroke="#fbe2a2" stroke-width="2.5"/>
+      <path d="M532 137Q557 154 583 156" stroke="#bc805e" stroke-width="2" fill="none"/>
+      <path d="M494 90Q504 84 511 91" fill="none" stroke="#72766a" stroke-width="2"/>
+      <ellipse cx="501" cy="101" rx="9" ry="11" fill="#d6a75f" stroke-width="1.8"/>
+      <ellipse cx="503" cy="102" rx="4.8" ry="6.8" fill="#293b3a" stroke="none">
+        <animate attributeName="ry" values="6.8;6.8;.5;6.8;6.8" keyTimes="0;.88;.90;.93;1" dur="5.3s" repeatCount="indefinite"/>
+      </ellipse>
+      <circle cx="504.5" cy="99" r="1.7" fill="#fffbed" stroke="none"/>
+      <!-- Scarf trails into the wind -->
+      <path d="M454 157Q420 155 389 124Q350 97 293 125L313 139 298 152Q350 124 389 150Q420 177 454 174Z" fill="#b94d38">
+        <animate attributeName="d" values="M454 157Q420 155 389 124Q350 97 293 125L313 139 298 152Q350 124 389 150Q420 177 454 174Z;M454 157Q420 158 389 141Q350 119 293 144L313 152 298 171Q350 146 389 163Q420 177 454 174Z;M454 157Q420 155 389 124Q350 97 293 125L313 139 298 152Q350 124 389 150Q420 177 454 174Z" dur="1.15s" repeatCount="indefinite"/>
+      </path>
+      <path d="M446 147Q468 164 498 154L498 168Q477 183 450 170Z" fill="#c65a41"/>
+      <path d="M455 155Q475 166 492 161" fill="none" stroke="#e98966" stroke-width="2"/>
+      <!-- The near wing follows the body and extends forward to the handlebar -->
+      <path d="M364 188Q392 174 424 192Q464 216 499 219Q539 222 590 209L641 211Q657 213 657 221Q657 230 645 230L595 232Q541 252 483 246Q425 264 381 239Q351 222 364 188Z" fill="#f7eed8"/>
+      <path d="M381 204Q405 223 439 230Q473 239 505 231M376 215Q401 237 433 243M397 193Q414 210 438 217" fill="none" stroke="#c2b49a" stroke-width="2.4"/>
+      <path d="M594 222Q623 217 644 220M609 229L646 225" fill="none" stroke="#c2b49a" stroke-width="2"/>
+    </g>
+    <g fill="none" stroke="#fcebc7" stroke-width="2.2" stroke-linecap="round" opacity=".8">
+      <path d="M90 175h60M126 191h72M72 229h36"/>
+      <animate attributeName="opacity" values=".25;.8;.25" dur="1.8s" repeatCount="indefinite"/>
+    </g>
+    <rect width="960" height="560" fill="url(#paper)" pointer-events="none"/>
+  </g>
+</svg>

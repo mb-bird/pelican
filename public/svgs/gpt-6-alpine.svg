@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 800 525" width="800" height="525" role="img" aria-labelledby="title desc">
+<title id="title">Alpine Express · 鹈鹕的山间骑行</title>
+<desc id="desc">A white pelican in a red cycling cap pedals past pine trees and snow-capped mountains, its scarf streaming in the wind.</desc>
+<defs>
+  <linearGradient id="sky" x2="0" y2="1">
+    <stop stop-color="#94d8d5"/><stop offset=".76" stop-color="#fff4ca"/>
+  </linearGradient>
+  <linearGradient id="bill" x2="0" y2="1">
+    <stop stop-color="#ffbd39"/><stop offset="1" stop-color="#fa693b"/>
+  </linearGradient>
+  <path id="pine" d="M0 0v-25h-30l19-29h-13l17-27h-10L0-120 17-81H7l17 27H11l19 29H4V0Z"/>
+  <g id="grove">
+    <use xlink:href="#pine" transform="translate(14) scale(1.4)"/>
+    <use xlink:href="#pine" transform="translate(66) scale(.8)"/>
+    <use xlink:href="#pine" transform="translate(161) scale(.55)"/>
+    <use xlink:href="#pine" transform="translate(204) scale(1.1)"/>
+    <use xlink:href="#pine" transform="translate(242) scale(.7)"/>
+  </g>
+  <g id="cloud" fill="#fffbea">
+    <path d="M0 0q0-14 21-14a27 27 0 0 1 52-2q28-5 34 16Z"/>
+    <path d="M74 9h53" stroke="#fffbea" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g id="wheel" fill="none">
+    <circle r="82" stroke="#182e3e" stroke-width="12"/>
+    <circle r="77" stroke="#fff3c9" stroke-width="4"/>
+    <g stroke="#315361" stroke-width="1.6">
+      <path id="spokes" d="M0-76V76M-76 0H76M-54-54 54 54M54-54-54 54"/>
+      <use xlink:href="#spokes" transform="rotate(22.5)"/>
+      <path d="M-9-62H9" stroke="#ffad31" stroke-width="7"/>
+      <path d="M0 69v7" stroke-width="4"/>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="1.4s" repeatCount="indefinite"/>
+    </g>
+    <circle r="11" fill="#244556"/>
+  </g>
+  <g id="road" stroke="#fff4cf" stroke-width="5">
+    <path d="M0 504h95m60-37h34"/>
+    <path d="M114 516h15m98-24h8" stroke="#699993"/>
+  </g>
+</defs>
+<rect width="800" height="525" fill="url(#sky)"/>
+<circle cx="575" cy="161" r="126" fill="#ffda76"/>
+<g>
+  <use xlink:href="#cloud" x="80" y="105"/>
+  <use xlink:href="#cloud" x="705" y="83"/>
+  <use xlink:href="#cloud" transform="translate(201 58) scale(.55)"/>
+  <animateTransform attributeName="transform" type="translate" values="0 0;-20 0;0 0" dur="12s" repeatCount="indefinite"/>
+</g>
+<path fill="#79b8b8" d="M0 261 132 136 248 243 314 189 474 310 599 233 684 150 800 252V434H0Z"/>
+<path fill="#fff9e4" d="M67 198 132 136 202 201 154 181 142 199 117 173ZM620 213 684 150 755 212 705 188 692 203 677 180Z"/>
+<path fill="#488993" d="M0 213 240 357 406 320 516 364 800 224V448H0Z"/>
+<path fill="#286573" d="M0 280Q380 492 800 287V450H0Z"/>
+<g fill="#194957">
+  <use xlink:href="#grove" y="438"/><use xlink:href="#grove" x="300" y="438"/>
+  <use xlink:href="#grove" x="600" y="438"/><use xlink:href="#grove" x="900" y="438"/>
+  <animateTransform attributeName="transform" type="translate" to="-300 0" dur="5s" repeatCount="indefinite"/>
+</g>
+<path fill="#95bf81" d="M0 410Q370 451 800 410V459H0Z"/>
+<path fill="#bad8c7" d="M0 450H800V525H0Z"/>
+<g stroke-linecap="round">
+  <use xlink:href="#road"/><use xlink:href="#road" x="276.46"/><use xlink:href="#road" x="552.92"/><use xlink:href="#road" x="829.38"/>
+  <animateTransform attributeName="transform" type="translate" to="-276.46 0" dur=".7s" repeatCount="indefinite"/>
+</g>
+<ellipse cx="393" cy="483" rx="253" ry="8" fill="#568983" opacity=".65"/>
+<g stroke="#182e3e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+  <use xlink:href="#wheel" x="245" y="394"/><use xlink:href="#wheel" x="550" y="394"/>
+  <!-- Far pedal -->
+  <g>
+    <path d="M383 388h39" stroke-width="8">
+      <animateTransform attributeName="transform" type="rotate" from="180 383 388" to="540 383 388" dur="1.4s" repeatCount="indefinite"/>
+    </path>
+    <g stroke-width="17"><path id="farLeg" d="M360 273.0L400.5 337.3 334.0 374.0" fill="none">
+      <animate attributeName="d" values="M360 273.0L400.5 337.3 334.0 374.0;M360 273.4L404.1 335.3 334.7 366.4;M360 273.8L408.2 332.5 337.0 359.1;M360 274.1L412.8 328.8 340.6 352.3;M360 274.5L417.9 323.7 345.4 346.4;M360 274.9L423.3 317.0 351.3 341.6;M360 275.2L428.2 308.7 358.1 338.0;M360 275.6L432.2 299.5 365.4 335.7;M360 276.0L434.6 290.5 373.0 335.0;M360 275.6L435.6 283.3 380.6 335.7;M360 275.2L435.9 279.0 387.9 338.0;M360 274.9L435.9 277.8 394.7 341.6;M360 274.5L435.9 279.1 400.6 346.4;M360 274.1L435.5 282.5 405.4 352.3;M360 273.8L434.7 287.6 409.0 359.1;M360 273.4L433.2 293.6 411.3 366.4;M360 273.0L430.9 300.4 412.0 374.0;M360 273.4L427.9 307.5 411.3 381.6;M360 273.8L424.2 314.5 409.0 388.9;M360 274.1L419.8 321.0 405.4 395.7;M360 274.5L415.0 327.0 400.6 401.6;M360 274.9L410.1 332.0 394.7 406.4;M360 275.2L405.5 336.1 387.9 410.0;M360 275.6L401.6 339.2 380.6 412.3;M360 276.0L398.6 341.5 373.0 413.0;M360 275.6L395.9 342.6 365.4 412.3;M360 275.2L394.2 343.1 358.1 410.0;M360 274.9L393.4 343.1 351.3 406.4;M360 274.5L393.5 342.7 345.4 401.6;M360 274.1L394.3 341.9 340.6 395.7;M360 273.8L395.8 340.8 337.0 388.9;M360 273.4L397.9 339.3 334.7 381.6;M360 273.0L400.5 337.3 334.0 374.0" dur="1.4s" repeatCount="indefinite"/>
+    </path></g>
+    <use xlink:href="#farLeg" stroke="#da6834" stroke-width="10"/>
+    <g transform="translate(344.0 388.0)">
+      <animateTransform attributeName="transform" type="translate" values="344.0 388.0;344.7 380.4;347.0 373.1;350.6 366.3;355.4 360.4;361.3 355.6;368.1 352.0;375.4 349.7;383.0 349.0;390.6 349.7;397.9 352.0;404.7 355.6;410.6 360.4;415.4 366.3;419.0 373.1;421.3 380.4;422.0 388.0;421.3 395.6;419.0 402.9;415.4 409.7;410.6 415.6;404.7 420.4;397.9 424.0;390.6 426.3;383.0 427.0;375.4 426.3;368.1 424.0;361.3 420.4;355.4 415.6;350.6 409.7;347.0 402.9;344.7 395.6;344.0 388.0" dur="1.4s" repeatCount="indefinite"/>
+      <path d="M-16 0H19" stroke-width="8"/>
+      <path fill="#da6834" d="M-16-16Q-25-3-13-3H26Q32-6 19-10L25-14Q10-20-5-16"/>
+    </g>
+  </g>
+  <g fill="none">
+    <path d="M336 300 383 388M518 328 492 250h38q21 0 21 17t-18 16" stroke-width="10"/>
+    <g stroke-width="14"><path id="frame" d="M245 394 347 321H514L383 388 347 321M383 388 245 394M509 307 533 379 550 394"/></g>
+    <use xlink:href="#frame" stroke="#ef4534" stroke-width="8"/>
+    <path d="M399 321h26m10 0h5" stroke="#fff2c7" stroke-width="8" stroke-linecap="butt"/>
+    <path d="M487 250h28" stroke-width="15"/>
+    <path d="M245 382 383 365a23 23 0 1 1 0 46l-138-5a12 12 0 0 1 0-24Z"/>
+    <circle cx="383" cy="388" r="19" stroke-width="6"/>
+  </g>
+  <circle cx="245" cy="394" r="5" fill="#fff4ce"/><circle cx="550" cy="394" r="5" fill="#fff4ce"/>
+  <path d="M291 289h84q14 10-9 13l-59 6q-17 0-16-19Z" fill="#733f36"/>
+  <!-- Near pedal -->
+  <g>
+    <path d="M383 388h39" stroke-width="8">
+      <animateTransform attributeName="transform" type="rotate" from="0 383 388" to="360 383 388" dur="1.4s" repeatCount="indefinite"/>
+    </path>
+    <g stroke-width="17"><path id="nearLeg" d="M360 273.0L430.9 300.4 412.0 374.0" fill="none">
+      <animate attributeName="d" values="M360 273.0L430.9 300.4 412.0 374.0;M360 273.4L427.9 307.5 411.3 381.6;M360 273.8L424.2 314.5 409.0 388.9;M360 274.1L419.8 321.0 405.4 395.7;M360 274.5L415.0 327.0 400.6 401.6;M360 274.9L410.1 332.0 394.7 406.4;M360 275.2L405.5 336.1 387.9 410.0;M360 275.6L401.6 339.2 380.6 412.3;M360 276.0L398.6 341.5 373.0 413.0;M360 275.6L395.9 342.6 365.4 412.3;M360 275.2L394.2 343.1 358.1 410.0;M360 274.9L393.4 343.1 351.3 406.4;M360 274.5L393.5 342.7 345.4 401.6;M360 274.1L394.3 341.9 340.6 395.7;M360 273.8L395.8 340.8 337.0 388.9;M360 273.4L397.9 339.3 334.7 381.6;M360 273.0L400.5 337.3 334.0 374.0;M360 273.4L404.1 335.3 334.7 366.4;M360 273.8L408.2 332.5 337.0 359.1;M360 274.1L412.8 328.8 340.6 352.3;M360 274.5L417.9 323.7 345.4 346.4;M360 274.9L423.3 317.0 351.3 341.6;M360 275.2L428.2 308.7 358.1 338.0;M360 275.6L432.2 299.5 365.4 335.7;M360 276.0L434.6 290.5 373.0 335.0;M360 275.6L435.6 283.3 380.6 335.7;M360 275.2L435.9 279.0 387.9 338.0;M360 274.9L435.9 277.8 394.7 341.6;M360 274.5L435.9 279.1 400.6 346.4;M360 274.1L435.5 282.5 405.4 352.3;M360 273.8L434.7 287.6 409.0 359.1;M360 273.4L433.2 293.6 411.3 366.4;M360 273.0L430.9 300.4 412.0 374.0" dur="1.4s" repeatCount="indefinite"/>
+    </path></g>
+    <use xlink:href="#nearLeg" stroke="#ffac32" stroke-width="10"/>
+    <g transform="translate(422.0 388.0)">
+      <animateTransform attributeName="transform" type="translate" values="422.0 388.0;421.3 395.6;419.0 402.9;415.4 409.7;410.6 415.6;404.7 420.4;397.9 424.0;390.6 426.3;383.0 427.0;375.4 426.3;368.1 424.0;361.3 420.4;355.4 415.6;350.6 409.7;347.0 402.9;344.7 395.6;344.0 388.0;344.7 380.4;347.0 373.1;350.6 366.3;355.4 360.4;361.3 355.6;368.1 352.0;375.4 349.7;383.0 349.0;390.6 349.7;397.9 352.0;404.7 355.6;410.6 360.4;415.4 366.3;419.0 373.1;421.3 380.4;422.0 388.0" dur="1.4s" repeatCount="indefinite"/>
+      <path d="M-16 0H19" stroke-width="8"/>
+      <path fill="#ffac32" d="M-16-16Q-25-3-13-3H26Q32-6 19-10L25-14Q10-20-5-16"/>
+    </g>
+  </g>
+  <circle cx="383" cy="388" r="6" fill="#fff4ce"/>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 3;0 0" dur=".7s" repeatCount="indefinite"/>
+    <path fill="#ec4336" d="M403 166Q354 139 312 161T188 144L209 165 181 179Q237 205 313 182T397 189Z">
+      <animate attributeName="d" dur="1.4s" repeatCount="indefinite" values="M403 166Q354 139 312 161T188 144L209 165 181 179Q237 205 313 182T397 189Z;M403 166Q358 180 312 156T188 165L209 180 181 200Q238 184 313 181T397 189Z;M403 166Q354 139 312 161T188 144L209 165 181 179Q237 205 313 182T397 189Z"/>
+    </path>
+    <path fill="#fff9e9" d="M226 227Q303 191 355 201Q390 198 388 149C364 108 385 66 430 66Q487 66 483 124L446 149C421 182 458 215 429 263Q408 301 339 295Q269 290 226 227Z"/>
+    <path fill="#bbd9db" stroke="none" d="M287 269Q397 301 421 212Q438 254 404 279Q357 310 287 269"/>
+    <path fill="#ed4834" d="M385 152Q414 166 446 156L449 177Q418 190 380 173Z"/>
+    <path fill="#294c63" d="M364 218Q400 196 431 213L497 237Q517 255 489 258L395 244Z"/>
+    <path fill="#fff9e9" d="M215 212Q280 223 332 207Q392 192 428 231Q392 226 357 259Q300 297 240 244L262 244Q229 234 215 212Z"/>
+    <path fill="#28465d" d="M215 212Q281 226 332 207Q305 231 276 231L306 237Q290 246 268 242L291 257Q261 255 240 244L262 244Q229 234 215 212Z"/>
+    <path fill="none" stroke="#8cb9bf" d="M325 228q14-12 29-10m-36 26q15-13 25-11"/>
+    <path fill="url(#bill)" d="M458 117 649 139Q615 197 530 194Q462 192 449 138Z"/>
+    <path fill="#ffce54" d="M459 108Q511 104 640 129Q667 133 649 157L643 143Q521 152 448 135Z"/>
+    <path d="M478 120h15M474 151q7 14 23 20" fill="none" stroke="#b65530" stroke-width="3"/>
+    <g transform="translate(432 110)">
+      <g>
+        <animateTransform attributeName="transform" type="scale" values="1 1;1 1;1 .08;1 1;1 1" keyTimes="0;.61;.63;.65;1" dur="4.2s" repeatCount="indefinite"/>
+        <circle r="15" fill="#fff"/><circle cx="5" r="8"/><circle cx="7" cy="-3" r="3" fill="white" stroke="none"/>
+      </g>
+    </g>
+    <path fill="#ef4936" d="M376 101C365 48 432 25 463 67L487 62Q508 64 482 74Z"/>
+    <path fill="none" stroke="#ffcb63" stroke-width="8" d="M395 91Q388 64 412 51"/>
+    <circle cx="405" cy="46" r="6" fill="#ef4936"/>
+  </g>
+</g>
+</svg>

@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zasmia · 鹈鹕骑自行车模型画廊</title>
+<meta name="description" content="用同一个提示词，让不同 AI 模型手写 SVG 画一只骑自行车的鹈鹕，并排对比它们的空间理解与造型能力。">
+<link rel="icon" href="shared/mark.svg">
+<script src="shared/theme.js"></script>
+<link rel="stylesheet" href="shared/theme.css">
+<link rel="stylesheet" href="style.css">
+<script defer src="models.js"></script>
+<script defer src="gallery.js"></script>
+<script defer src="shared/analytics.js"></script>
+</head>
+<body data-stage="paper">
+<div class="bg-glow" aria-hidden="true"></div>
+
+<header>
+  <a href="/" class="brand"><img src="shared/mark.svg" width="34" alt="">Zasmia <span class="slash">/ <span data-en="Pelican">鹈鹕骑车</span></span></a>
+  <nav>
+    <a href="/" class="nav-link" data-en="← Garden">← 回到花园</a>
+    <button id="theme-toggle" class="pill theme-toggle" type="button" aria-label="切换夜间主题" aria-pressed="false" title="切换夜间主题">☾</button>
+    <button id="lang" class="pill" type="button">EN</button>
+  </nav>
+</header>
+
+<main class="wrap">
+  <section class="intro">
+    <small>LLM SVG BENCHMARK · PELICAN ON A BICYCLE</small>
+    <h1 data-en="Pelican on a Bicycle">鹈鹕骑自行车</h1>
+    <p class="lead" data-en="One prompt, many models. A living gallery collecting pure-SVG pelicans riding bicycles drawn by different AI models.">
+      同一个提示词，不同的模型。这里收集各个 AI 模型直接手写 SVG 画出的「鹈鹕骑自行车」，看看它们各自如何理解鸟类解剖、车架几何与一点点幽默感。
+    </p>
+
+    <div class="prompt-box">
+      <div class="prompt-meta">
+        <span data-en="BENCHMARK PROMPT">统一提示词</span>
+        <button id="copy-prompt" class="mini-btn" type="button" data-en="Copy prompt">复制提示词</button>
+      </div>
+      <code id="prompt-text">Generate an animated SVG of a pelican riding a bicycle.</code>
+    </div>
+  </section>
+
+  <section class="toolbar" aria-label="画廊控制栏">
+    <div class="toolbar-left">
+      <div class="stat-pill"><strong id="model-count">0</strong> <span data-en="models collected">个模型已收录</span></div>
+      <div class="providers" id="providers" role="group" aria-label="按厂商筛选"></div>
+    </div>
+
+    <div class="toolbar-right">
+      <label class="search-wrap">
+        <span class="sr-only">搜索模型</span>
+        <input id="search" type="search" placeholder="搜索模型名或备注…" autocomplete="off">
+      </label>
+
+      <div class="seg" id="stage-seg" role="group" aria-label="画布底色">
+        <button type="button" data-stage="paper" class="active" data-en="Paper">画纸</button>
+        <button type="button" data-stage="dark" data-en="Dark">暗夜</button>
+        <button type="button" data-stage="grid" data-en="Grid">网格</button>
+      </div>
+
+      <button type="button" id="compare-btn" class="pill compare-toggle" data-en="Compare">并排对比</button>
+    </div>
+  </section>
+
+  <section id="compare-bar" class="compare-bar" hidden>
+    <span id="compare-status"></span>
+    <div class="compare-actions">
+      <button type="button" id="open-compare" class="primary-btn sm" disabled data-en="Open side-by-side">开始对比</button>
+      <button type="button" id="exit-compare" class="mini-btn" data-en="Done">退出</button>
+    </div>
+  </section>
+
+  <section class="grid" id="gallery" aria-live="polite"></section>
+</main>
+
+<footer>
+  <span>© 2026 Zasmia · <span data-en="Pelican SVG Benchmark Gallery">鹈鹕骑自行车模型画廊</span></span>
+  <a href="/" class="foot-link" data-en="Back to Zasmia ↗">返回数字花园 ↗</a>
+</footer>
+
+<!-- 放大灯箱 / 源码查看 -->
+<dialog id="lightbox" class="lightbox" aria-labelledby="lb-title">
+  <div class="lb-head">
+    <div>
+      <small id="lb-meta"></small>
+      <h2 id="lb-title"></h2>
+    </div>
+    <div class="lb-head-actions">
+      <div class="seg" id="lb-view-seg">
+        <button type="button" data-view="visual" class="active" data-en="Visual">画面</button>
+        <button type="button" data-view="code" data-en="SVG Code">SVG 源码</button>
+      </div>
+      <button class="close-btn" type="button" aria-label="Close">×</button>
+    </div>
+  </div>
+
+  <div class="lb-body">
+    <div id="lb-visual" class="lb-stage">
+      <img id="lb-img" alt="">
+    </div>
+    <div id="lb-code-wrap" class="lb-code-wrap" hidden>
+      <div class="code-bar">
+        <span id="lb-code-info">SVG</span>
+        <button type="button" id="lb-copy-code" class="mini-btn" data-en="Copy SVG">复制源码</button>
+      </div>
+      <pre><code id="lb-code"></code></pre>
+    </div>
+  </div>
+
+  <p id="lb-note" class="lb-note"></p>
+
+  <div class="lb-foot">
+    <div class="lb-nav">
+      <button type="button" id="lb-prev" class="mini-btn">← <span data-en="Prev">上一个</span></button>
+      <button type="button" id="lb-next" class="mini-btn"><span data-en="Next">下一个</span> →</button>
+    </div>
+    <div class="lb-tools">
+      <div class="seg" id="lb-stage-seg">
+        <button type="button" data-stage="paper" class="active" data-en="Paper">画纸</button>
+        <button type="button" data-stage="dark" data-en="Dark">暗夜</button>
+        <button type="button" data-stage="grid" data-en="Grid">网格</button>
+      </div>
+      <a id="lb-download" class="mini-btn" download data-en="Download SVG">下载 SVG</a>
+    </div>
+  </div>
+</dialog>
+
+<!-- 并排对比弹窗 -->
+<dialog id="compare-dialog" class="compare-dialog" aria-labelledby="cmp-title">
+  <div class="lb-head">
+    <div>
+      <small>SIDE BY SIDE</small>
+      <h2 id="cmp-title" data-en="Model Comparison">模型并排对比</h2>
+    </div>
+    <button class="close-btn" type="button" aria-label="Close">×</button>
+  </div>
+  <div id="compare-grid" class="compare-grid"></div>
+</dialog>
+</body>
+</html>
