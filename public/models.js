@@ -9,6 +9,16 @@ window.PELICAN_PROMPT = 'Generate an animated SVG of a pelican riding a bicycle.
 
 window.PELICAN_MODELS = [
   {
+    id: 'gemini-carbon-medium',
+    model: 'Gemini Carbon (中)',
+    modelEn: 'Gemini Carbon (Medium)',
+    provider: 'Google',
+    date: '2026-12-30',
+    svg: 'svgs/gemini-carbon-medium.svg',
+    note: '《木栈道晨风》：系着蓝白水手领巾的鹈鹕骑着钴蓝复古单车掠过海滨木栈道，藤编车筐里的小银鱼欢快摆尾，双腿按 24 帧反向运动学精准蹬踏，金色喉囊随节奏轻晃。',
+    noteEn: 'Boardwalk Breeze. A pelican in a fluttering sailor neckerchief pedals a cobalt cruiser with a wicker basket and wiggling silver fish along a sunny seaside boardwalk, driven by 24-frame IK legs.'
+  },
+  {
     id: 'gpt-6-2-astra-coast-post',
     model: 'GPT-6.2 Astra (中)',
     modelEn: 'GPT-6.2 Astra (Medium)',
